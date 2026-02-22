@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+
+venv/
+
+.env
+
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+build/
+dist/
+*.egg-info/
+
+daily_catholic_readings.txt
