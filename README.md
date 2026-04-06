@@ -1,3 +1,5 @@
+# Archive
+Moved to https://forgejo.gth.sh/greg/catholic-daily-app
 # Catholic Daily App
 
 Small Python script that fetches daily Catholic readings and produces
